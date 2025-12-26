@@ -1,0 +1,103 @@
+PROJETOS/
+.venv/
+__pycache__/
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*$py.class
+
+# =========================
+# Ambientes virtuais
+# =========================
+.env
+.venv
+venv/
+.venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# =========================
+# Distribuição / build
+# =========================
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Testes / Cobertura
+# =========================
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# =========================
+# Ferramentas de qualidade
+# =========================
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+.pyre/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints
+
+# =========================
+# IDEs e editores
+# =========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# =========================
+# Sistema operacional
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# SQLite
+# =========================
+*.sqlite
+*.sqlite3
+
+# =========================
+# Arquivos temporários
+# =========================
+*.tmp
+*.bak
+*.swp
+*~
